@@ -1,0 +1,48 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun mem_7fffffffffeff10_1_32 () (_ BitVec 32))
+(declare-fun mem_7fffffffffeff08_3_32 () (_ BitVec 32))
+(declare-fun mem_7fffffffffeff0c_2_32 () (_ BitVec 32))
+(assert
+ (and (distinct (_ bv0 32) mem_7fffffffffeff10_1_32) true))
+(assert
+ (let ((?x6 ((_ zero_extend 32) mem_7fffffffffeff10_1_32)))
+ (let ((?x45 (bvlshr ?x6 (_ bv31 64))))
+ (let ((?x46 ((_ extract 0 0) ?x45)))
+ (let ((?x47 (bvand ?x46 (_ bv1 1))))
+ (= (_ bv0 1) ?x47))))))
+(assert
+ (bvslt (_ bv2 32) mem_7fffffffffeff08_3_32))
+(assert
+ (let ((?x125 ((_ to_fp 11 53) roundNearestTiesToEven mem_7fffffffffeff10_1_32)))
+ (let ((?x193 (fp.mul roundNearestTiesToEven (fp #b0 #b10000000010 #x8000000000000) ?x125)))
+ (let ((?x116 ((_ to_fp 11 53) roundNearestTiesToEven mem_7fffffffffeff08_3_32)))
+ (let ((?x194 (fp.add roundNearestTiesToEven ?x116 ?x193)))
+ (let ((?x198 (fp.mul roundNearestTiesToEven (fp #b0 #b10000000011 #xf000000000000) ?x194)))
+ (let ((?x181 ((_ to_fp 11 53) roundNearestTiesToEven mem_7fffffffffeff0c_2_32)))
+ (let ((?x199 (fp.add roundNearestTiesToEven ?x181 ?x198)))
+ (let (($x205 (fp.eq (fp #b0 #b10000010010 #x1f83a00000000) ?x199)))
+ (let ((?x208 (ite $x205 (_ bv64 32) (_ bv69 32))))
+ (let (($x204 (fp.gt (fp #b0 #b10000010010 #x1f83a00000000) ?x199)))
+ (let ((?x209 (ite $x204 (_ bv0 32) ?x208)))
+ (let (($x203 (fp.lt (fp #b0 #b10000010010 #x1f83a00000000) ?x199)))
+ (let ((?x210 (ite $x203 (_ bv1 32) ?x209)))
+ (let ((?x226 ((_ extract 7 0) ?x210)))
+ (let ((?x233 (bvand ?x226 (_ bv1 8))))
+ (and (distinct (_ bv0 8) ?x233) true)))))))))))))))))
+(check-sat)
+
+; 路径签名信息:
+; 输入变量值: {}
+; 约束信息: {'count': 4, 'types': ['inequality', 'equality', 'other', 'inequality'], 'array_related_count': 0}
+; 内存哈希: -2105495412640073556
+; 
+; 时间信息:
+; 符号执行开始时间: 2025-08-28 03:30:06
+; 总探索时间: 0.000 秒
+; 项目设置时间: 0.040 秒
+; 路径探索时间: 4.852 秒
+; 状态分析时间: 0.000 秒
+; 路径索引: 8/8
+; 程序输出:
+Result: -1418188837

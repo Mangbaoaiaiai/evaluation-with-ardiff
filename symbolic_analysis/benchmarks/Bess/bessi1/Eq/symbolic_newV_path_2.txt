@@ -1,0 +1,33 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun mem_7fffffffffeff20_1_32 () (_ BitVec 32))
+(assert
+ (let ((?x10 ((_ to_fp 11 53) roundNearestTiesToEven mem_7fffffffffeff20_1_32)))
+ (let ((?x11 (fp.to_ieee_bv ?x10)))
+ (let ((?x29 ((_ extract 62 0) ?x11)))
+ (let ((?x31 (concat (_ bv0 1) ?x29)))
+ (let ((?x23 ((_ to_fp 11 53) ?x31)))
+ (let ((?x21 ((_ fp.to_sbv 32) roundTowardZero ?x23)))
+ (bvsge (_ bv3 32) ?x21))))))))
+(assert
+ (let ((?x6 ((_ zero_extend 32) mem_7fffffffffeff20_1_32)))
+ (let ((?x4778 (bvlshr ?x6 (_ bv31 64))))
+ (let ((?x4779 ((_ extract 0 0) ?x4778)))
+ (let ((?x4247 (bvand ?x4779 (_ bv1 1))))
+ (and (distinct (_ bv0 1) ?x4247) true))))))
+(check-sat)
+
+; 路径签名信息:
+; 输入变量值: {}
+; 约束信息: {'count': 2, 'types': ['other', 'inequality'], 'array_related_count': 0}
+; 内存哈希: 5219031828561863353
+; 
+; 时间信息:
+; 符号执行开始时间: 2025-08-28 02:58:56
+; 总探索时间: 0.000 秒
+; 项目设置时间: 0.041 秒
+; 路径探索时间: 2.479 秒
+; 状态分析时间: 0.000 秒
+; 路径索引: 2/2
+; 程序输出:
+Result: -1

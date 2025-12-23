@@ -1,0 +1,37 @@
+符号执行时间报告
+==================================================
+
+分析程序: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/Eq/symbolic_oldV
+输出前缀: symbolic_oldV
+超时设置: 60 秒
+数组符号化: 启用
+
+时间统计:
+------------------------------
+开始时间: 2025-08-28 03:30:13
+结束时间: 2025-08-28 03:30:18
+项目设置时间: 0.036 秒 (0.7%)
+路径探索时间: 5.168 秒 (94.4%)
+状态分析时间: 0.273 秒 (5.0%)
+总计时间: 5.477 秒
+
+分析结果:
+------------------------------
+发现路径数: 9
+探索效率: 1.74 路径/秒
+平均路径分析时间: 0.030 秒/路径
+
+数组符号化信息:
+------------------------------
+
+生成的文件:
+------------------------------
+symbolic_oldV_path_1.txt
+symbolic_oldV_path_2.txt
+symbolic_oldV_path_3.txt
+symbolic_oldV_path_4.txt
+symbolic_oldV_path_5.txt
+symbolic_oldV_path_6.txt
+symbolic_oldV_path_7.txt
+symbolic_oldV_path_8.txt
+symbolic_oldV_path_9.txt

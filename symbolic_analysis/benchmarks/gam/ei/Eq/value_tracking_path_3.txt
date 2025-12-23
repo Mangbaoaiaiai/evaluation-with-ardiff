@@ -1,0 +1,118 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun scanf_d_1_32 () (_ BitVec 32))
+(declare-fun packet_0_stdin_2_80 () (_ BitVec 80))
+(declare-fun unconstrained_ret_log_3_64 () (_ BitVec 64))
+(assert
+ (let ((?x22 (bvudiv scanf_d_1_32 (_ bv1 32))))
+ (let ((?x21 (bvurem ?x22 (_ bv10 32))))
+ (let ((?x19 (bvadd ?x21 (_ bv48 32))))
+ (let ((?x18 ((_ extract 7 0) ?x19)))
+ (let ((?x6 ((_ extract 7 0) packet_0_stdin_2_80)))
+ (= ?x6 ?x18)))))))
+(assert
+ (let ((?x14 (bvudiv scanf_d_1_32 (_ bv10 32))))
+ (let ((?x12 (bvurem ?x14 (_ bv10 32))))
+ (let ((?x11 (bvadd ?x12 (_ bv48 32))))
+ (let ((?x10 ((_ extract 7 0) ?x11)))
+ (let ((?x16 ((_ extract 15 8) packet_0_stdin_2_80)))
+ (= ?x16 ?x10)))))))
+(assert
+ (let ((?x24 (bvudiv scanf_d_1_32 (_ bv100 32))))
+ (let ((?x25 (bvurem ?x24 (_ bv10 32))))
+ (let ((?x26 (bvadd ?x25 (_ bv48 32))))
+ (let ((?x27 ((_ extract 7 0) ?x26)))
+ (let ((?x8 ((_ extract 23 16) packet_0_stdin_2_80)))
+ (= ?x8 ?x27)))))))
+(assert
+ (let ((?x31 (bvudiv scanf_d_1_32 (_ bv1000 32))))
+ (let ((?x32 (bvurem ?x31 (_ bv10 32))))
+ (let ((?x33 (bvadd ?x32 (_ bv48 32))))
+ (let ((?x34 ((_ extract 7 0) ?x33)))
+ (let ((?x29 ((_ extract 31 24) packet_0_stdin_2_80)))
+ (= ?x29 ?x34)))))))
+(assert
+ (let ((?x38 (bvudiv scanf_d_1_32 (_ bv10000 32))))
+ (let ((?x39 (bvurem ?x38 (_ bv10 32))))
+ (let ((?x40 (bvadd ?x39 (_ bv48 32))))
+ (let ((?x41 ((_ extract 7 0) ?x40)))
+ (let ((?x36 ((_ extract 39 32) packet_0_stdin_2_80)))
+ (= ?x36 ?x41)))))))
+(assert
+ (let ((?x45 (bvudiv scanf_d_1_32 (_ bv100000 32))))
+ (let ((?x46 (bvurem ?x45 (_ bv10 32))))
+ (let ((?x47 (bvadd ?x46 (_ bv48 32))))
+ (let ((?x48 ((_ extract 7 0) ?x47)))
+ (let ((?x43 ((_ extract 47 40) packet_0_stdin_2_80)))
+ (= ?x43 ?x48)))))))
+(assert
+ (let ((?x52 (bvudiv scanf_d_1_32 (_ bv1000000 32))))
+ (let ((?x53 (bvurem ?x52 (_ bv10 32))))
+ (let ((?x54 (bvadd ?x53 (_ bv48 32))))
+ (let ((?x55 ((_ extract 7 0) ?x54)))
+ (let ((?x50 ((_ extract 55 48) packet_0_stdin_2_80)))
+ (= ?x50 ?x55)))))))
+(assert
+ (let ((?x59 (bvudiv scanf_d_1_32 (_ bv10000000 32))))
+ (let ((?x60 (bvurem ?x59 (_ bv10 32))))
+ (let ((?x61 (bvadd ?x60 (_ bv48 32))))
+ (let ((?x62 ((_ extract 7 0) ?x61)))
+ (let ((?x57 ((_ extract 63 56) packet_0_stdin_2_80)))
+ (= ?x57 ?x62)))))))
+(assert
+ (let ((?x66 (bvudiv scanf_d_1_32 (_ bv100000000 32))))
+ (let ((?x67 (bvurem ?x66 (_ bv10 32))))
+ (let ((?x68 (bvadd ?x67 (_ bv48 32))))
+ (let ((?x69 ((_ extract 7 0) ?x68)))
+ (let ((?x64 ((_ extract 71 64) packet_0_stdin_2_80)))
+ (= ?x64 ?x69)))))))
+(assert
+ (let ((?x73 (bvudiv scanf_d_1_32 (_ bv1000000000 32))))
+ (let ((?x74 (bvurem ?x73 (_ bv10 32))))
+ (let ((?x75 (bvadd ?x74 (_ bv48 32))))
+ (let ((?x76 ((_ extract 7 0) ?x75)))
+ (let ((?x71 ((_ extract 79 72) packet_0_stdin_2_80)))
+ (= ?x71 ?x76)))))))
+(assert
+ (bvslt (_ bv0 32) scanf_d_1_32))
+(assert
+ (bvsle (_ bv2147483648 32) scanf_d_1_32))
+(assert
+ (let ((?x5586 ((_ to_fp 11 53) roundNearestTiesToEven scanf_d_1_32)))
+ (let ((?x9294 ((_ extract 62 0) unconstrained_ret_log_3_64)))
+ (let ((?x1016 ((_ extract 63 63) unconstrained_ret_log_3_64)))
+ (let ((?x7319 (bvnot ?x1016)))
+ (let ((?x7269 (concat ?x7319 ?x9294)))
+ (let ((?x9284 ((_ to_fp 11 53) ?x7269)))
+ (let (($x9259 (fp.eq ?x9284 ?x5586)))
+ (let ((?x6916 (ite $x9259 (_ bv64 32) (_ bv69 32))))
+ (let (($x1008 (fp.gt ?x9284 ?x5586)))
+ (let ((?x5662 (ite $x1008 (_ bv0 32) ?x6916)))
+ (let (($x5577 (fp.lt ?x9284 ?x5586)))
+ (let ((?x6910 (ite $x5577 (_ bv1 32) ?x5662)))
+ (let ((?x6629 ((_ extract 7 0) ?x6910)))
+ (let ((?x778 (bvand ?x6629 (_ bv1 8))))
+ (= (_ bv0 8) ?x778))))))))))))))))
+(assert
+ (let ((?x55433 (bvmul scanf_d_1_32 (_ bv0 32))))
+ (bvsge scanf_d_1_32 ?x55433)))
+(assert
+ (let ((?x45108 (bvashr scanf_d_1_32 (_ bv31 32))))
+ (let ((?x45094 (concat ?x45108 scanf_d_1_32)))
+ (let ((?x43938 (bvsdiv ?x45094 (_ bv2 64))))
+ (let ((?x42998 ((_ extract 31 0) ?x43938)))
+ (let ((?x42952 (bvmul scanf_d_1_32 ?x42998)))
+ (let ((?x43885 (bvashr ?x42952 (_ bv31 32))))
+ (let ((?x43008 (concat ?x43885 ?x42952)))
+ (let ((?x43009 (bvsdiv ?x43008 (_ bv2 64))))
+ (let ((?x43019 ((_ extract 31 0) ?x43009)))
+ (let ((?x42992 (bvadd scanf_d_1_32 ?x43019)))
+ (let ((?x43005 (bvmul ?x42992 (_ bv0 32))))
+ (bvslt ?x43019 ?x43005)))))))))))))
+(check-sat)
+
+; 路径 3 分析结果:
+; 程序输出: Result: -235683832
+; 输入变量: {}
+; 约束数量: 15
+; 分析时间: 2025-09-10 22:52:19

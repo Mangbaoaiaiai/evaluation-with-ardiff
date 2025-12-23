@@ -1,0 +1,705 @@
+增强的程序等价性分析报告（四类判断）
+============================================================
+
+📋 总体结论:
+------------------------------
+程序等价性: ❌ 不等价
+
+📊 四类分析统计:
+------------------------------
+✅ 等价路径对: 0
+⚠️  疑似不等价-约束: 0
+⚠️  疑似不等价-输出: 9
+❌ 不等价路径对: 72
+程序1未匹配路径: 9
+程序2未匹配路径: 9
+
+⏱️  时间统计:
+------------------------------
+分析开始时间: 2025-09-11 00:45:34
+分析结束时间: 2025-09-11 00:46:05
+总分析时间: 30.893 秒
+  - 符号执行时间: 0.000 秒
+  - 文件加载时间: 0.003 秒
+  - 路径比较时间: 30.889 秒
+    * SMT约束验证: 30.886 秒 (81 次)
+    * 数组状态比较: 0.000 秒 (0 次)
+平均SMT求解时间: 0.381 秒
+平均数组比较时间: 0.000 秒
+
+⚠️  疑似不等价-输出 (约束等价但输出不同):
+------------------------------
+1. 路径 1 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_1.txt
+   约束结果: equivalent
+   输出1: Result: 1
+   输出2: Result: 0
+   比较耗时: 0.061 秒
+
+2. 路径 2 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_2.txt
+   约束结果: equivalent
+   输出1: Result: 1190421426
+   输出2: Result: 380391451
+   比较耗时: 0.015 秒
+
+3. 路径 3 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_3.txt
+   约束结果: equivalent
+   输出1: Result: 12437794
+   输出2: Result: 17827124
+   比较耗时: 0.014 秒
+
+4. 路径 4 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_4.txt
+   约束结果: equivalent
+   输出1: Result: 456196157
+   输出2: Result: 1075462459
+   比较耗时: 0.015 秒
+
+5. 路径 5 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_5.txt
+   约束结果: equivalent
+   输出1: Result: 1720998
+   输出2: Result: 1532610128
+   比较耗时: 0.014 秒
+
+6. 路径 6 vs 路径 6
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_6.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_6.txt
+   约束结果: equivalent
+   输出1: Result: 23399618
+   输出2: Result: -724049835
+   比较耗时: 0.014 秒
+
+7. 路径 7 vs 路径 7
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_7.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_7.txt
+   约束结果: equivalent
+   输出1: Result: 17826759
+   输出2: Result: -2129656889
+   比较耗时: 0.015 秒
+
+8. 路径 8 vs 路径 8
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_8.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_8.txt
+   约束结果: equivalent
+   输出1: Result: 538654709
+   输出2: Result: 1063990995
+   比较耗时: 0.014 秒
+
+9. 路径 9 vs 路径 9
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_9.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_9.txt
+   约束结果: equivalent
+   输出1: Result: 1719062
+   输出2: Result: 1721362
+   比较耗时: 0.014 秒
+
+❌ 不等价路径对:
+------------------------------
+1. 路径 1 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_2.txt
+   约束结果: not_equivalent
+   输出1: Result: 1
+   输出2: Result: 380391451
+   比较耗时: 0.378 秒
+
+2. 路径 1 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_3.txt
+   约束结果: not_equivalent
+   输出1: Result: 1
+   输出2: Result: 17827124
+   比较耗时: 0.985 秒
+
+3. 路径 1 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_4.txt
+   约束结果: not_equivalent
+   输出1: Result: 1
+   输出2: Result: 1075462459
+   比较耗时: 0.684 秒
+
+4. 路径 1 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_5.txt
+   约束结果: not_equivalent
+   输出1: Result: 1
+   输出2: Result: 1532610128
+   比较耗时: 0.355 秒
+
+5. 路径 1 vs 路径 6
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_6.txt
+   约束结果: not_equivalent
+   输出1: Result: 1
+   输出2: Result: -724049835
+   比较耗时: 0.307 秒
+
+6. 路径 1 vs 路径 7
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_7.txt
+   约束结果: not_equivalent
+   输出1: Result: 1
+   输出2: Result: -2129656889
+   比较耗时: 0.109 秒
+
+7. 路径 1 vs 路径 8
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_8.txt
+   约束结果: not_equivalent
+   输出1: Result: 1
+   输出2: Result: 1063990995
+   比较耗时: 0.293 秒
+
+8. 路径 1 vs 路径 9
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_9.txt
+   约束结果: not_equivalent
+   输出1: Result: 1
+   输出2: Result: 1721362
+   比较耗时: 0.470 秒
+
+9. 路径 2 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_1.txt
+   约束结果: not_equivalent
+   输出1: Result: 1190421426
+   输出2: Result: 0
+   比较耗时: 0.296 秒
+
+10. 路径 2 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_3.txt
+   约束结果: not_equivalent
+   输出1: Result: 1190421426
+   输出2: Result: 17827124
+   比较耗时: 0.310 秒
+
+11. 路径 2 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_4.txt
+   约束结果: not_equivalent
+   输出1: Result: 1190421426
+   输出2: Result: 1075462459
+   比较耗时: 0.386 秒
+
+12. 路径 2 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_5.txt
+   约束结果: not_equivalent
+   输出1: Result: 1190421426
+   输出2: Result: 1532610128
+   比较耗时: 0.365 秒
+
+13. 路径 2 vs 路径 6
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_6.txt
+   约束结果: not_equivalent
+   输出1: Result: 1190421426
+   输出2: Result: -724049835
+   比较耗时: 0.434 秒
+
+14. 路径 2 vs 路径 7
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_7.txt
+   约束结果: not_equivalent
+   输出1: Result: 1190421426
+   输出2: Result: -2129656889
+   比较耗时: 0.400 秒
+
+15. 路径 2 vs 路径 8
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_8.txt
+   约束结果: not_equivalent
+   输出1: Result: 1190421426
+   输出2: Result: 1063990995
+   比较耗时: 0.463 秒
+
+16. 路径 2 vs 路径 9
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_9.txt
+   约束结果: not_equivalent
+   输出1: Result: 1190421426
+   输出2: Result: 1721362
+   比较耗时: 0.825 秒
+
+17. 路径 3 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_1.txt
+   约束结果: not_equivalent
+   输出1: Result: 12437794
+   输出2: Result: 0
+   比较耗时: 0.540 秒
+
+18. 路径 3 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_2.txt
+   约束结果: not_equivalent
+   输出1: Result: 12437794
+   输出2: Result: 380391451
+   比较耗时: 0.309 秒
+
+19. 路径 3 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_4.txt
+   约束结果: not_equivalent
+   输出1: Result: 12437794
+   输出2: Result: 1075462459
+   比较耗时: 0.494 秒
+
+20. 路径 3 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_5.txt
+   约束结果: not_equivalent
+   输出1: Result: 12437794
+   输出2: Result: 1532610128
+   比较耗时: 0.402 秒
+
+21. 路径 3 vs 路径 6
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_6.txt
+   约束结果: not_equivalent
+   输出1: Result: 12437794
+   输出2: Result: -724049835
+   比较耗时: 0.404 秒
+
+22. 路径 3 vs 路径 7
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_7.txt
+   约束结果: not_equivalent
+   输出1: Result: 12437794
+   输出2: Result: -2129656889
+   比较耗时: 0.370 秒
+
+23. 路径 3 vs 路径 8
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_8.txt
+   约束结果: not_equivalent
+   输出1: Result: 12437794
+   输出2: Result: 1063990995
+   比较耗时: 0.483 秒
+
+24. 路径 3 vs 路径 9
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_9.txt
+   约束结果: not_equivalent
+   输出1: Result: 12437794
+   输出2: Result: 1721362
+   比较耗时: 0.636 秒
+
+25. 路径 4 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_1.txt
+   约束结果: not_equivalent
+   输出1: Result: 456196157
+   输出2: Result: 0
+   比较耗时: 0.331 秒
+
+26. 路径 4 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_2.txt
+   约束结果: not_equivalent
+   输出1: Result: 456196157
+   输出2: Result: 380391451
+   比较耗时: 0.419 秒
+
+27. 路径 4 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_3.txt
+   约束结果: not_equivalent
+   输出1: Result: 456196157
+   输出2: Result: 17827124
+   比较耗时: 0.407 秒
+
+28. 路径 4 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_5.txt
+   约束结果: not_equivalent
+   输出1: Result: 456196157
+   输出2: Result: 1532610128
+   比较耗时: 0.445 秒
+
+29. 路径 4 vs 路径 6
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_6.txt
+   约束结果: not_equivalent
+   输出1: Result: 456196157
+   输出2: Result: -724049835
+   比较耗时: 0.314 秒
+
+30. 路径 4 vs 路径 7
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_7.txt
+   约束结果: not_equivalent
+   输出1: Result: 456196157
+   输出2: Result: -2129656889
+   比较耗时: 0.353 秒
+
+31. 路径 4 vs 路径 8
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_8.txt
+   约束结果: not_equivalent
+   输出1: Result: 456196157
+   输出2: Result: 1063990995
+   比较耗时: 0.648 秒
+
+32. 路径 4 vs 路径 9
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_9.txt
+   约束结果: not_equivalent
+   输出1: Result: 456196157
+   输出2: Result: 1721362
+   比较耗时: 0.406 秒
+
+33. 路径 5 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_1.txt
+   约束结果: not_equivalent
+   输出1: Result: 1720998
+   输出2: Result: 0
+   比较耗时: 0.363 秒
+
+34. 路径 5 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_2.txt
+   约束结果: not_equivalent
+   输出1: Result: 1720998
+   输出2: Result: 380391451
+   比较耗时: 0.426 秒
+
+35. 路径 5 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_3.txt
+   约束结果: not_equivalent
+   输出1: Result: 1720998
+   输出2: Result: 17827124
+   比较耗时: 0.365 秒
+
+36. 路径 5 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_4.txt
+   约束结果: not_equivalent
+   输出1: Result: 1720998
+   输出2: Result: 1075462459
+   比较耗时: 0.416 秒
+
+37. 路径 5 vs 路径 6
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_6.txt
+   约束结果: not_equivalent
+   输出1: Result: 1720998
+   输出2: Result: -724049835
+   比较耗时: 0.385 秒
+
+38. 路径 5 vs 路径 7
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_7.txt
+   约束结果: not_equivalent
+   输出1: Result: 1720998
+   输出2: Result: -2129656889
+   比较耗时: 0.368 秒
+
+39. 路径 5 vs 路径 8
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_8.txt
+   约束结果: not_equivalent
+   输出1: Result: 1720998
+   输出2: Result: 1063990995
+   比较耗时: 0.339 秒
+
+40. 路径 5 vs 路径 9
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_9.txt
+   约束结果: not_equivalent
+   输出1: Result: 1720998
+   输出2: Result: 1721362
+   比较耗时: 0.710 秒
+
+41. 路径 6 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_6.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_1.txt
+   约束结果: not_equivalent
+   输出1: Result: 23399618
+   输出2: Result: 0
+   比较耗时: 0.389 秒
+
+42. 路径 6 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_6.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_2.txt
+   约束结果: not_equivalent
+   输出1: Result: 23399618
+   输出2: Result: 380391451
+   比较耗时: 0.426 秒
+
+43. 路径 6 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_6.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_3.txt
+   约束结果: not_equivalent
+   输出1: Result: 23399618
+   输出2: Result: 17827124
+   比较耗时: 0.331 秒
+
+44. 路径 6 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_6.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_4.txt
+   约束结果: not_equivalent
+   输出1: Result: 23399618
+   输出2: Result: 1075462459
+   比较耗时: 0.336 秒
+
+45. 路径 6 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_6.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_5.txt
+   约束结果: not_equivalent
+   输出1: Result: 23399618
+   输出2: Result: 1532610128
+   比较耗时: 0.581 秒
+
+46. 路径 6 vs 路径 7
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_6.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_7.txt
+   约束结果: not_equivalent
+   输出1: Result: 23399618
+   输出2: Result: -2129656889
+   比较耗时: 0.469 秒
+
+47. 路径 6 vs 路径 8
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_6.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_8.txt
+   约束结果: not_equivalent
+   输出1: Result: 23399618
+   输出2: Result: 1063990995
+   比较耗时: 0.467 秒
+
+48. 路径 6 vs 路径 9
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_6.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_9.txt
+   约束结果: not_equivalent
+   输出1: Result: 23399618
+   输出2: Result: 1721362
+   比较耗时: 0.576 秒
+
+49. 路径 7 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_7.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_1.txt
+   约束结果: not_equivalent
+   输出1: Result: 17826759
+   输出2: Result: 0
+   比较耗时: 0.297 秒
+
+50. 路径 7 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_7.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_2.txt
+   约束结果: not_equivalent
+   输出1: Result: 17826759
+   输出2: Result: 380391451
+   比较耗时: 0.333 秒
+
+51. 路径 7 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_7.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_3.txt
+   约束结果: not_equivalent
+   输出1: Result: 17826759
+   输出2: Result: 17827124
+   比较耗时: 0.495 秒
+
+52. 路径 7 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_7.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_4.txt
+   约束结果: not_equivalent
+   输出1: Result: 17826759
+   输出2: Result: 1075462459
+   比较耗时: 0.364 秒
+
+53. 路径 7 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_7.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_5.txt
+   约束结果: not_equivalent
+   输出1: Result: 17826759
+   输出2: Result: 1532610128
+   比较耗时: 0.718 秒
+
+54. 路径 7 vs 路径 6
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_7.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_6.txt
+   约束结果: not_equivalent
+   输出1: Result: 17826759
+   输出2: Result: -724049835
+   比较耗时: 0.317 秒
+
+55. 路径 7 vs 路径 8
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_7.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_8.txt
+   约束结果: not_equivalent
+   输出1: Result: 17826759
+   输出2: Result: 1063990995
+   比较耗时: 0.315 秒
+
+56. 路径 7 vs 路径 9
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_7.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_9.txt
+   约束结果: not_equivalent
+   输出1: Result: 17826759
+   输出2: Result: 1721362
+   比较耗时: 0.380 秒
+
+57. 路径 8 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_8.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_1.txt
+   约束结果: not_equivalent
+   输出1: Result: 538654709
+   输出2: Result: 0
+   比较耗时: 0.334 秒
+
+58. 路径 8 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_8.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_2.txt
+   约束结果: not_equivalent
+   输出1: Result: 538654709
+   输出2: Result: 380391451
+   比较耗时: 0.317 秒
+
+59. 路径 8 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_8.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_3.txt
+   约束结果: not_equivalent
+   输出1: Result: 538654709
+   输出2: Result: 17827124
+   比较耗时: 0.323 秒
+
+60. 路径 8 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_8.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_4.txt
+   约束结果: not_equivalent
+   输出1: Result: 538654709
+   输出2: Result: 1075462459
+   比较耗时: 0.361 秒
+
+61. 路径 8 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_8.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_5.txt
+   约束结果: not_equivalent
+   输出1: Result: 538654709
+   输出2: Result: 1532610128
+   比较耗时: 0.368 秒
+
+62. 路径 8 vs 路径 6
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_8.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_6.txt
+   约束结果: not_equivalent
+   输出1: Result: 538654709
+   输出2: Result: -724049835
+   比较耗时: 0.370 秒
+
+63. 路径 8 vs 路径 7
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_8.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_7.txt
+   约束结果: not_equivalent
+   输出1: Result: 538654709
+   输出2: Result: -2129656889
+   比较耗时: 0.411 秒
+
+64. 路径 8 vs 路径 9
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_8.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_9.txt
+   约束结果: not_equivalent
+   输出1: Result: 538654709
+   输出2: Result: 1721362
+   比较耗时: 0.419 秒
+
+65. 路径 9 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_9.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_1.txt
+   约束结果: not_equivalent
+   输出1: Result: 1719062
+   输出2: Result: 0
+   比较耗时: 0.380 秒
+
+66. 路径 9 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_9.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_2.txt
+   约束结果: not_equivalent
+   输出1: Result: 1719062
+   输出2: Result: 380391451
+   比较耗时: 0.736 秒
+
+67. 路径 9 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_9.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_3.txt
+   约束结果: not_equivalent
+   输出1: Result: 1719062
+   输出2: Result: 17827124
+   比较耗时: 0.381 秒
+
+68. 路径 9 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_9.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_4.txt
+   约束结果: not_equivalent
+   输出1: Result: 1719062
+   输出2: Result: 1075462459
+   比较耗时: 0.565 秒
+
+69. 路径 9 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_9.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_5.txt
+   约束结果: not_equivalent
+   输出1: Result: 1719062
+   输出2: Result: 1532610128
+   比较耗时: 0.460 秒
+
+70. 路径 9 vs 路径 6
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_9.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_6.txt
+   约束结果: not_equivalent
+   输出1: Result: 1719062
+   输出2: Result: -724049835
+   比较耗时: 0.321 秒
+
+71. 路径 9 vs 路径 7
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_9.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_7.txt
+   约束结果: not_equivalent
+   输出1: Result: 1719062
+   输出2: Result: -2129656889
+   比较耗时: 0.436 秒
+
+72. 路径 9 vs 路径 8
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_newV_path_9.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/caldat/julday/NEq/symbolic_oldV_path_8.txt
+   约束结果: not_equivalent
+   输出1: Result: 1719062
+   输出2: Result: 1063990995
+   比较耗时: 0.340 秒
+
+❌ 程序1中的未匹配路径:
+------------------------------
+  路径 1
+  路径 2
+  路径 3
+  路径 4
+  路径 5
+  路径 6
+  路径 7
+  路径 8
+  路径 9
+
+❌ 程序2中的未匹配路径:
+------------------------------
+  路径 1
+  路径 2
+  路径 3
+  路径 4
+  路径 5
+  路径 6
+  路径 7
+  路径 8
+  路径 9
+

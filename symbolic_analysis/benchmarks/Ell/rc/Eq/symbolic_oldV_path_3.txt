@@ -1,0 +1,74 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun mem_7fffffffffeff1c_2_32 () (_ BitVec 32))
+(declare-fun mem_7fffffffffeff20_1_32 () (_ BitVec 32))
+(assert
+ (let ((?x10 ((_ zero_extend 32) mem_7fffffffffeff1c_2_32)))
+ (let ((?x13 (bvlshr ?x10 (_ bv31 64))))
+ (let ((?x22 ((_ extract 0 0) ?x13)))
+ (let ((?x29 (bvand ?x22 (_ bv1 1))))
+ (= (_ bv0 1) ?x29))))))
+(assert
+ (and (distinct (_ bv0 32) mem_7fffffffffeff20_1_32) true))
+(assert
+ (let ((?x78 ((_ to_fp 11 53) roundNearestTiesToEven mem_7fffffffffeff20_1_32)))
+ (let ((?x79 (fp.to_ieee_bv ?x78)))
+ (let ((?x91 ((_ extract 62 0) ?x79)))
+ (let ((?x98 (concat (_ bv0 1) ?x91)))
+ (let ((?x99 ((_ to_fp 11 53) ?x98)))
+ (let ((?x76 ((_ to_fp 11 53) roundNearestTiesToEven mem_7fffffffffeff1c_2_32)))
+ (let ((?x100 (fp.add roundNearestTiesToEven ?x76 ?x99)))
+ (let (($x90 (fp.eq (_ +zero 11 53) ?x100)))
+ (let ((?x93 (ite $x90 (_ bv64 32) (_ bv69 32))))
+ (let (($x89 (fp.gt (_ +zero 11 53) ?x100)))
+ (let ((?x96 (ite $x89 (_ bv0 32) ?x93)))
+ (let (($x87 (fp.lt (_ +zero 11 53) ?x100)))
+ (let ((?x97 (ite $x87 (_ bv1 32) ?x96)))
+ (let ((?x103 ((_ zero_extend 32) ?x97)))
+ (let ((?x105 (bvand ?x103 (_ bv69 64))))
+ (let ((?x166 (bvlshr ?x105 (_ bv6 64))))
+ (let ((?x163 ((_ extract 7 0) ?x166)))
+ (let ((?x162 ((_ extract 7 0) ?x97)))
+ (let ((?x160 (bvand ?x162 (_ bv69 8))))
+ (let ((?x164 (bvor ?x160 ?x163)))
+ (let ((?x108 (bvand ?x164 (_ bv1 8))))
+ (= (_ bv1 8) ?x108)))))))))))))))))))))))
+(assert
+ (let ((?x76 ((_ to_fp 11 53) roundNearestTiesToEven mem_7fffffffffeff1c_2_32)))
+ (let ((?x78 ((_ to_fp 11 53) roundNearestTiesToEven mem_7fffffffffeff20_1_32)))
+ (let ((?x79 (fp.to_ieee_bv ?x78)))
+ (let ((?x91 ((_ extract 62 0) ?x79)))
+ (let ((?x98 (concat (_ bv0 1) ?x91)))
+ (let ((?x99 ((_ to_fp 11 53) ?x98)))
+ (let ((?x2211 (fp.add roundNearestTiesToEven ?x99 ?x76)))
+ (let (($x74 (fp.eq ?x2211 (fp #b0 #b10000011101 #xfffffffc00000))))
+ (let ((?x70 (ite $x74 (_ bv64 32) (_ bv69 32))))
+ (let (($x73 (fp.gt ?x2211 (fp #b0 #b10000011101 #xfffffffc00000))))
+ (let ((?x971 (ite $x73 (_ bv0 32) ?x70)))
+ (let (($x519 (fp.lt ?x2211 (fp #b0 #b10000011101 #xfffffffc00000))))
+ (let ((?x2455 (ite $x519 (_ bv1 32) ?x971)))
+ (let ((?x2440 ((_ zero_extend 32) ?x2455)))
+ (let ((?x423 (bvand ?x2440 (_ bv69 64))))
+ (let ((?x2311 (bvlshr ?x423 (_ bv6 64))))
+ (let ((?x1665 ((_ extract 7 0) ?x2311)))
+ (let ((?x2431 ((_ extract 7 0) ?x2455)))
+ (let ((?x2212 (bvand ?x2431 (_ bv69 8))))
+ (let ((?x2762 (bvor ?x2212 ?x1665)))
+ (let ((?x2360 (bvand ?x2762 (_ bv1 8))))
+ (and (distinct (_ bv1 8) ?x2360) true)))))))))))))))))))))))
+(check-sat)
+
+; 路径签名信息:
+; 输入变量值: {}
+; 约束信息: {'count': 4, 'types': ['equality', 'inequality', 'equality', 'inequality'], 'array_related_count': 0}
+; 内存哈希: -6986543308871509052
+; 
+; 时间信息:
+; 符号执行开始时间: 2025-08-28 03:13:38
+; 总探索时间: 0.000 秒
+; 项目设置时间: 0.043 秒
+; 路径探索时间: 11.660 秒
+; 状态分析时间: 0.000 秒
+; 路径索引: 3/3
+; 程序输出:
+Result: -10000

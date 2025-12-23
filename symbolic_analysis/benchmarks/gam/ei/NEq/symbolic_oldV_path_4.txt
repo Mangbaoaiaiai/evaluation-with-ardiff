@@ -1,0 +1,56 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun mem_7fffffffffeff20_1_32 () (_ BitVec 32))
+(declare-fun unconstrained_ret_log_2_64 () (_ BitVec 64))
+(assert
+ (bvslt (_ bv0 32) mem_7fffffffffeff20_1_32))
+(assert
+ (bvsle (_ bv0 32) mem_7fffffffffeff20_1_32))
+(assert
+ (let ((?x44 ((_ to_fp 11 53) roundNearestTiesToEven mem_7fffffffffeff20_1_32)))
+ (let ((?x160 ((_ extract 62 0) unconstrained_ret_log_2_64)))
+ (let ((?x158 ((_ extract 63 63) unconstrained_ret_log_2_64)))
+ (let ((?x159 (bvnot ?x158)))
+ (let ((?x153 (concat ?x159 ?x160)))
+ (let ((?x157 ((_ to_fp 11 53) ?x153)))
+ (let (($x152 (fp.eq ?x157 ?x44)))
+ (let ((?x150 (ite $x152 (_ bv64 32) (_ bv69 32))))
+ (let (($x156 (fp.gt ?x157 ?x44)))
+ (let ((?x147 (ite $x156 (_ bv0 32) ?x150)))
+ (let (($x155 (fp.lt ?x157 ?x44)))
+ (let ((?x149 (ite $x155 (_ bv1 32) ?x147)))
+ (let ((?x197 ((_ extract 7 0) ?x149)))
+ (let ((?x241 (bvand ?x197 (_ bv1 8))))
+ (= (_ bv0 8) ?x241))))))))))))))))
+(assert
+ (let ((?x14963 (bvmul mem_7fffffffffeff20_1_32 (_ bv0 32))))
+ (bvsge mem_7fffffffffeff20_1_32 ?x14963)))
+(assert
+ (let ((?x14904 (bvashr mem_7fffffffffeff20_1_32 (_ bv31 32))))
+ (let ((?x14907 (concat ?x14904 mem_7fffffffffeff20_1_32)))
+ (let ((?x15082 (bvsdiv ?x14907 (_ bv2 64))))
+ (let ((?x14980 ((_ extract 31 0) ?x15082)))
+ (let ((?x15084 (bvmul mem_7fffffffffeff20_1_32 ?x14980)))
+ (let ((?x15071 (bvashr ?x15084 (_ bv31 32))))
+ (let ((?x15080 (concat ?x15071 ?x15084)))
+ (let ((?x15088 (bvsdiv ?x15080 (_ bv2 64))))
+ (let ((?x14864 ((_ extract 31 0) ?x15088)))
+ (let ((?x15076 (bvadd mem_7fffffffffeff20_1_32 ?x14864)))
+ (let ((?x15070 (bvmul ?x15076 (_ bv0 32))))
+ (bvsge ?x14864 ?x15070)))))))))))))
+(check-sat)
+
+; 路径签名信息:
+; 输入变量值: {}
+; 约束信息: {'count': 5, 'types': ['other', 'other', 'equality', 'other', 'other'], 'array_related_count': 0}
+; 内存哈希: 6258213956108683680
+; 
+; 时间信息:
+; 符号执行开始时间: 2025-08-28 03:35:44
+; 总探索时间: 0.000 秒
+; 项目设置时间: 0.039 秒
+; 路径探索时间: 4.921 秒
+; 状态分析时间: 0.000 秒
+; 路径索引: 4/4
+; 程序输出:
+Result: 500481987

@@ -1,0 +1,58 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun mem_7fffffffffeff20_1_32 () (_ BitVec 32))
+(declare-fun unconstrained_ret_log_2_64 () (_ BitVec 64))
+(assert
+ (bvslt (_ bv0 32) mem_7fffffffffeff20_1_32))
+(assert
+ (bvsle (_ bv0 32) mem_7fffffffffeff20_1_32))
+(assert
+ (let ((?x44 ((_ to_fp 11 53) roundNearestTiesToEven mem_7fffffffffeff20_1_32)))
+ (let ((?x160 ((_ extract 62 0) unconstrained_ret_log_2_64)))
+ (let ((?x158 ((_ extract 63 63) unconstrained_ret_log_2_64)))
+ (let ((?x159 (bvnot ?x158)))
+ (let ((?x153 (concat ?x159 ?x160)))
+ (let ((?x157 ((_ to_fp 11 53) ?x153)))
+ (let (($x152 (fp.eq ?x157 ?x44)))
+ (let ((?x150 (ite $x152 (_ bv64 32) (_ bv69 32))))
+ (let (($x156 (fp.gt ?x157 ?x44)))
+ (let ((?x147 (ite $x156 (_ bv0 32) ?x150)))
+ (let (($x155 (fp.lt ?x157 ?x44)))
+ (let ((?x149 (ite $x155 (_ bv1 32) ?x147)))
+ (let ((?x197 ((_ extract 7 0) ?x149)))
+ (let ((?x241 (bvand ?x197 (_ bv1 8))))
+ (= (_ bv0 8) ?x241))))))))))))))))
+(assert
+ (= (_ bv10 32) mem_7fffffffffeff20_1_32))
+(assert
+ (let ((?x39802 (bvmul mem_7fffffffffeff20_1_32 (_ bv0 32))))
+ (bvsge mem_7fffffffffeff20_1_32 ?x39802)))
+(assert
+ (let ((?x39794 (bvashr mem_7fffffffffeff20_1_32 (_ bv31 32))))
+ (let ((?x39795 (concat ?x39794 mem_7fffffffffeff20_1_32)))
+ (let ((?x47813 (bvsdiv ?x39795 (_ bv2 64))))
+ (let ((?x48182 ((_ extract 31 0) ?x47813)))
+ (let ((?x47762 (bvmul mem_7fffffffffeff20_1_32 ?x48182)))
+ (let ((?x48243 (bvashr ?x47762 (_ bv31 32))))
+ (let ((?x47781 (concat ?x48243 ?x47762)))
+ (let ((?x16909 (bvsdiv ?x47781 (_ bv2 64))))
+ (let ((?x17202 ((_ extract 31 0) ?x16909)))
+ (let ((?x14566 (bvadd mem_7fffffffffeff20_1_32 ?x17202)))
+ (let ((?x14529 (bvmul ?x14566 (_ bv0 32))))
+ (bvsge ?x17202 ?x14529)))))))))))))
+(check-sat)
+
+; 路径签名信息:
+; 输入变量值: {}
+; 约束信息: {'count': 6, 'types': ['other', 'other', 'equality', 'equality', 'other', 'other'], 'array_related_count': 0}
+; 内存哈希: 8960773466616515608
+; 
+; 时间信息:
+; 符号执行开始时间: 2025-08-28 03:35:37
+; 总探索时间: 0.000 秒
+; 项目设置时间: 0.037 秒
+; 路径探索时间: 6.346 秒
+; 状态分析时间: 0.000 秒
+; 路径索引: 5/5
+; 程序输出:
+Result: 35

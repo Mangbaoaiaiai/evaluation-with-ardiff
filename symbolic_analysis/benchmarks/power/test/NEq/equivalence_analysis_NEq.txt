@@ -1,0 +1,251 @@
+增强的程序等价性分析报告（四类判断）
+============================================================
+
+📋 总体结论:
+------------------------------
+程序等价性: ❌ 不等价
+
+📊 四类分析统计:
+------------------------------
+✅ 等价路径对: 0
+⚠️  疑似不等价-约束: 2
+⚠️  疑似不等价-输出: 5
+❌ 不等价路径对: 18
+程序1未匹配路径: 5
+程序2未匹配路径: 5
+
+⏱️  时间统计:
+------------------------------
+分析开始时间: 2025-09-11 00:46:10
+分析结束时间: 2025-09-11 00:46:10
+总分析时间: 0.764 秒
+  - 符号执行时间: 0.000 秒
+  - 文件加载时间: 0.002 秒
+  - 路径比较时间: 0.760 秒
+    * SMT约束验证: 0.759 秒 (25 次)
+    * 数组状态比较: 0.000 秒 (0 次)
+平均SMT求解时间: 0.030 秒
+平均数组比较时间: 0.000 秒
+
+⚠️  疑似不等价-约束 (约束不等价但输出相同):
+------------------------------
+1. 路径 3 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_2.txt
+   约束结果: not_equivalent
+   输出1: Result: 14
+   输出2: Result: 14
+   比较耗时: 0.018 秒
+
+2. 路径 4 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_5.txt
+   约束结果: not_equivalent
+   输出1: Result: 13
+   输出2: Result: 13
+   比较耗时: 0.027 秒
+
+⚠️  疑似不等价-输出 (约束等价但输出不同):
+------------------------------
+1. 路径 1 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_1.txt
+   约束结果: equivalent
+   输出1: Result: 10
+   输出2: Result: 0
+   比较耗时: 0.062 秒
+
+2. 路径 2 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_2.txt
+   约束结果: equivalent
+   输出1: Result: 24
+   输出2: Result: 14
+   比较耗时: 0.014 秒
+
+3. 路径 3 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_3.txt
+   约束结果: equivalent
+   输出1: Result: 14
+   输出2: Result: 4
+   比较耗时: 0.013 秒
+
+4. 路径 4 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_4.txt
+   约束结果: equivalent
+   输出1: Result: 13
+   输出2: Result: 3
+   比较耗时: 0.013 秒
+
+5. 路径 5 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_5.txt
+   约束结果: equivalent
+   输出1: Result: 28
+   输出2: Result: 13
+   比较耗时: 0.013 秒
+
+❌ 不等价路径对:
+------------------------------
+1. 路径 1 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_2.txt
+   约束结果: not_equivalent
+   输出1: Result: 10
+   输出2: Result: 14
+   比较耗时: 0.053 秒
+
+2. 路径 1 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_3.txt
+   约束结果: not_equivalent
+   输出1: Result: 10
+   输出2: Result: 4
+   比较耗时: 0.024 秒
+
+3. 路径 1 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_4.txt
+   约束结果: not_equivalent
+   输出1: Result: 10
+   输出2: Result: 3
+   比较耗时: 0.023 秒
+
+4. 路径 1 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_1.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_5.txt
+   约束结果: not_equivalent
+   输出1: Result: 10
+   输出2: Result: 13
+   比较耗时: 0.022 秒
+
+5. 路径 2 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_1.txt
+   约束结果: not_equivalent
+   输出1: Result: 24
+   输出2: Result: 0
+   比较耗时: 0.023 秒
+
+6. 路径 2 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_3.txt
+   约束结果: not_equivalent
+   输出1: Result: 24
+   输出2: Result: 4
+   比较耗时: 0.046 秒
+
+7. 路径 2 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_4.txt
+   约束结果: not_equivalent
+   输出1: Result: 24
+   输出2: Result: 3
+   比较耗时: 0.041 秒
+
+8. 路径 2 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_2.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_5.txt
+   约束结果: not_equivalent
+   输出1: Result: 24
+   输出2: Result: 13
+   比较耗时: 0.026 秒
+
+9. 路径 3 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_1.txt
+   约束结果: not_equivalent
+   输出1: Result: 14
+   输出2: Result: 0
+   比较耗时: 0.042 秒
+
+10. 路径 3 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_4.txt
+   约束结果: not_equivalent
+   输出1: Result: 14
+   输出2: Result: 3
+   比较耗时: 0.039 秒
+
+11. 路径 3 vs 路径 5
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_3.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_5.txt
+   约束结果: not_equivalent
+   输出1: Result: 14
+   输出2: Result: 13
+   比较耗时: 0.026 秒
+
+12. 路径 4 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_1.txt
+   约束结果: not_equivalent
+   输出1: Result: 13
+   输出2: Result: 0
+   比较耗时: 0.023 秒
+
+13. 路径 4 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_2.txt
+   约束结果: not_equivalent
+   输出1: Result: 13
+   输出2: Result: 14
+   比较耗时: 0.051 秒
+
+14. 路径 4 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_4.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_3.txt
+   约束结果: not_equivalent
+   输出1: Result: 13
+   输出2: Result: 4
+   比较耗时: 0.040 秒
+
+15. 路径 5 vs 路径 1
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_1.txt
+   约束结果: not_equivalent
+   输出1: Result: 28
+   输出2: Result: 0
+   比较耗时: 0.040 秒
+
+16. 路径 5 vs 路径 2
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_2.txt
+   约束结果: not_equivalent
+   输出1: Result: 28
+   输出2: Result: 14
+   比较耗时: 0.038 秒
+
+17. 路径 5 vs 路径 3
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_3.txt
+   约束结果: not_equivalent
+   输出1: Result: 28
+   输出2: Result: 4
+   比较耗时: 0.023 秒
+
+18. 路径 5 vs 路径 4
+   文件1: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_newV_path_5.txt
+   文件2: /root/ardiff/symbolic_analysis/benchmarks/power/test/NEq/symbolic_oldV_path_4.txt
+   约束结果: not_equivalent
+   输出1: Result: 28
+   输出2: Result: 3
+   比较耗时: 0.018 秒
+
+❌ 程序1中的未匹配路径:
+------------------------------
+  路径 1
+  路径 2
+  路径 3
+  路径 4
+  路径 5
+
+❌ 程序2中的未匹配路径:
+------------------------------
+  路径 1
+  路径 2
+  路径 3
+  路径 4
+  路径 5
+

@@ -1,0 +1,77 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun mem_7fffffffffeff40_1_32 () (_ BitVec 32))
+(declare-fun unconstrained_ret_log_2_64 () (_ BitVec 64))
+(assert
+ (bvslt (_ bv0 32) mem_7fffffffffeff40_1_32))
+(assert
+ (bvsle (_ bv2147483648 32) mem_7fffffffffeff40_1_32))
+(assert
+ (let ((?x44 ((_ to_fp 11 53) roundNearestTiesToEven mem_7fffffffffeff40_1_32)))
+ (let ((?x161 ((_ extract 62 0) unconstrained_ret_log_2_64)))
+ (let ((?x159 ((_ extract 63 63) unconstrained_ret_log_2_64)))
+ (let ((?x160 (bvnot ?x159)))
+ (let ((?x154 (concat ?x160 ?x161)))
+ (let ((?x158 ((_ to_fp 11 53) ?x154)))
+ (let (($x153 (fp.eq ?x158 ?x44)))
+ (let ((?x151 (ite $x153 (_ bv64 32) (_ bv69 32))))
+ (let (($x157 (fp.gt ?x158 ?x44)))
+ (let ((?x148 (ite $x157 (_ bv0 32) ?x151)))
+ (let (($x156 (fp.lt ?x158 ?x44)))
+ (let ((?x150 (ite $x156 (_ bv1 32) ?x148)))
+ (let ((?x242 ((_ extract 7 0) ?x150)))
+ (let ((?x240 (bvand ?x242 (_ bv1 8))))
+ (and (distinct (_ bv0 8) ?x240) true))))))))))))))))
+(assert
+ (and (distinct (_ bv0 32) mem_7fffffffffeff40_1_32) true))
+(assert
+ (let ((?x332 ((_ extract 31 31) mem_7fffffffffeff40_1_32)))
+ (let ((?x14997 (concat (concat (concat (concat (concat ?x332 ?x332) ?x332) ?x332) ?x332) ?x332)))
+ (let ((?x15002 (concat (concat (concat (concat (concat ?x14997 ?x332) ?x332) ?x332) ?x332) ?x332)))
+ (let ((?x15007 (concat (concat (concat (concat (concat ?x15002 ?x332) ?x332) ?x332) ?x332) ?x332)))
+ (let ((?x15012 (concat (concat (concat (concat (concat ?x15007 ?x332) ?x332) ?x332) ?x332) ?x332)))
+ (let ((?x15017 (concat (concat (concat (concat (concat ?x15012 ?x332) ?x332) ?x332) ?x332) ?x332)))
+ (let ((?x15022 (concat (concat (concat (concat (concat ?x15017 ?x332) ?x332) ?x332) ?x332) ?x332)))
+ (let ((?x15024 (concat (concat ?x15022 ?x332) mem_7fffffffffeff40_1_32)))
+ (let ((?x15025 (bvsdiv (_ bv1 64) ?x15024)))
+ (let ((?x15026 ((_ extract 31 0) ?x15025)))
+ (bvsle (_ bv0 32) ?x15026))))))))))))
+(assert
+ (let ((?x332 ((_ extract 31 31) mem_7fffffffffeff40_1_32)))
+ (let ((?x14997 (concat (concat (concat (concat (concat ?x332 ?x332) ?x332) ?x332) ?x332) ?x332)))
+ (let ((?x15002 (concat (concat (concat (concat (concat ?x14997 ?x332) ?x332) ?x332) ?x332) ?x332)))
+ (let ((?x15007 (concat (concat (concat (concat (concat ?x15002 ?x332) ?x332) ?x332) ?x332) ?x332)))
+ (let ((?x15012 (concat (concat (concat (concat (concat ?x15007 ?x332) ?x332) ?x332) ?x332) ?x332)))
+ (let ((?x15017 (concat (concat (concat (concat (concat ?x15012 ?x332) ?x332) ?x332) ?x332) ?x332)))
+ (let ((?x15022 (concat (concat (concat (concat (concat ?x15017 ?x332) ?x332) ?x332) ?x332) ?x332)))
+ (let ((?x15024 (concat (concat ?x15022 ?x332) mem_7fffffffffeff40_1_32)))
+ (let ((?x15025 (bvsdiv (_ bv1 64) ?x15024)))
+ (let ((?x15026 ((_ extract 31 0) ?x15025)))
+ (bvsle (_ bv1 32) ?x15026))))))))))))
+(check-sat)
+
+; 路径签名信息:
+; 输入变量值: {}
+; 约束信息: {'count': 6, 'types': ['other', 'other', 'inequality', 'inequality', 'other', 'other']}
+; 程序输出: Result: 0
+; 输出追踪分析:
+;   路径ID: 2
+;   程序输出: Result: 0
+;   提取的数值: [0]
+;   符号变量: {}
+;   关系分析:
+;     关系 1:
+;       数值: 0
+;       直接符号关系: False
+;       约束推导: True
+;       涉及符号变量: []
+;       约束分析: {'relevant_constraints': [(0, '<Bool mem_7fffffffffeff40_1_32 >s 0x0>'), (1, '<Bool mem_7fffffffffeff40_1_32 >=s 0x80000000>'), (2, '<Bool ((if fpLT(fpToFP(~unconstrained_ret_log_2_64[63:63] .. unconstrained_ret_log_2_64[62:0], DOUBLE), fpToFP(RM.RM_NearestTiesEven, mem_7fffffffffeff40_1_32, DOUBLE)) then 0x1 else (if fpGT(fpToFP(~unconstrained_ret_log_2_64[63:63] .. unconstrained_ret_log_2_64[62:0], DOUBLE), fpToFP(RM.RM_NearestTiesEven, mem_7fffffffffeff40_1_32, DOUBLE)) then 0x0 else (if fpEQ(fpToFP(~unconstrained_ret_log_2_64[63:63] .. unconstrained_ret_log_2_64[62:0], DOUBLE), fpToFP(RM.RM_NearestTiesEven, mem_7fffffffffeff40_1_32, DOUBLE)) then 0x40 else 0x45)))[7:0] & 1) != 0>'), (3, '<Bool mem_7fffffffffeff40_1_32 != 0x0>'), (4, '<Bool 0x1 /s (mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32)[31:0] >=s 0x0>'), (5, '<Bool 0x1 /s (mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32[31:31] .. mem_7fffffffffeff40_1_32)[31:0] >=s 0x1>')], 'symbolic_vars_in_constraints': set(), 'constraint_types': {}}
+;       求解器分析: {'can_solve': False, 'solution': {}, 'error': None}
+; 
+; 时间信息:
+; 符号执行开始时间: 2025-09-11 00:21:48
+; 总探索时间: 0.000 秒
+; 项目设置时间: 0.041 秒
+; 路径探索时间: 3.958 秒
+; 状态分析时间: 0.000 秒
+; 路径索引: 2/2

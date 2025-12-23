@@ -1,0 +1,32 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun mem_7fffffffffeff40_1_32 () (_ BitVec 32))
+(assert
+ (bvsge (_ bv0 32) mem_7fffffffffeff40_1_32))
+(check-sat)
+
+; 路径签名信息:
+; 输入变量值: {}
+; 约束信息: {'count': 1, 'types': ['other']}
+; 程序输出: Result: -10000
+; 输出追踪分析:
+;   路径ID: 1
+;   程序输出: Result: -10000
+;   提取的数值: [-10000]
+;   符号变量: {}
+;   关系分析:
+;     关系 1:
+;       数值: -10000
+;       直接符号关系: False
+;       约束推导: True
+;       涉及符号变量: []
+;       约束分析: {'relevant_constraints': [], 'symbolic_vars_in_constraints': set(), 'constraint_types': {}}
+;       求解器分析: {'can_solve': False, 'solution': {}, 'error': None}
+; 
+; 时间信息:
+; 符号执行开始时间: 2025-09-11 00:21:48
+; 总探索时间: 0.000 秒
+; 项目设置时间: 0.041 秒
+; 路径探索时间: 3.958 秒
+; 状态分析时间: 0.000 秒
+; 路径索引: 1/1
