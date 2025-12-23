@@ -47,3 +47,9 @@ target/
 eclipse/
 nbproject/
 
+# Large files (exceed GitHub 100MB limit)
+graalvm/
+*.tar.gz
+symbolic_analysis/graalvm/
+symbolic_analysis/graalvm.tar.gz
+
